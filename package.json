@@ -23,7 +23,7 @@
     "@types/node": "^24.19.1",
     "husky": "^9.1.7",
     "lint-staged": "^17.6.1",
-    "mongodb": "^7.9.0",
+    "mongodb": "^7.9.1",
     "prettier": "^3.10.1",
     "typescript": "^7.0.2"
   },
